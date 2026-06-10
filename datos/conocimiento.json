@@ -1,0 +1,214 @@
+{
+  "apps": {
+    "youtube": {
+      "tipo": "web",
+      "ejecutable": "https://www.youtube.com",
+      "espera_segundos": 2,
+      "acciones": {
+        "buscar_video": {
+          "metodo": "url",
+          "template": "https://www.youtube.com/results?search_query={argumento}",
+          "necesita_argumento": true,
+          "descripcion": "Buscar un video en YouTube"
+        },
+        "pausar": {
+          "metodo": "hotkey",
+          "valor": [
+            "k"
+          ],
+          "necesita_argumento": false,
+          "descripcion": "Pausar o reproducir"
+        },
+        "pantalla_completa": {
+          "metodo": "hotkey",
+          "valor": [
+            "f"
+          ],
+          "necesita_argumento": false,
+          "descripcion": "Pantalla completa"
+        },
+        "silenciar": {
+          "metodo": "hotkey",
+          "valor": [
+            "m"
+          ],
+          "necesita_argumento": false,
+          "descripcion": "Silenciar o activar sonido"
+        },
+      }
+    },
+    "chatgpt": {
+      "tipo": "web",
+      "ejecutable": "https://chat.openai.com",
+      "espera_segundos": 3,
+      "acciones": {
+        "nuevo_chat": {
+          "metodo": "hotkey",
+          "valor": [
+            "ctrl",
+            "shift",
+            "o"
+          ],
+          "necesita_argumento": false,
+          "descripcion": "Abrir nuevo chat"
+        }
+      }
+    },
+    "claude": {
+      "tipo": "web",
+      "ejecutable": "https://claude.ai",
+      "espera_segundos": 3,
+      "acciones": {
+        "nuevo_chat": {
+          "metodo": "hotkey",
+          "valor": [
+            "ctrl",
+            "shift",
+            "o"
+          ],
+          "necesita_argumento": false,
+          "descripcion": "Abrir nuevo chat"
+        }
+      }
+    },
+    "chrome": {
+      "tipo": "app",
+      "ejecutable": "chrome.exe",
+      "espera_segundos": 2,
+      "acciones": {
+        "nueva_pestana": {
+          "metodo": "hotkey",
+          "valor": [
+            "ctrl",
+            "t"
+          ],
+          "necesita_argumento": false,
+          "descripcion": "Nueva pestaña"
+        },
+        "cerrar_pestana": {
+          "metodo": "hotkey",
+          "valor": [
+            "ctrl",
+            "w"
+          ],
+          "necesita_argumento": false,
+          "descripcion": "Cerrar pestaña"
+        },
+        "ir_a_url": {
+          "metodo": "hotkey",
+          "valor": [
+            "ctrl",
+            "l"
+          ],
+          "necesita_argumento": true,
+          "descripcion": "Ir a una URL"
+        }
+      }
+    },
+    "bloc_de_notas": {
+      "tipo": "app",
+      "ejecutable": "notepad.exe",
+      "espera_segundos": 1,
+      "acciones": {
+        "guardar": {
+          "metodo": "hotkey",
+          "valor": [
+            "ctrl",
+            "s"
+          ],
+          "necesita_argumento": false,
+          "descripcion": "Guardar archivo"
+        },
+        "guardar_como": {
+          "metodo": "hotkey",
+          "valor": [
+            "ctrl",
+            "shift",
+            "s"
+          ],
+          "necesita_argumento": false,
+          "descripcion": "Guardar como"
+        },
+        "buscar": {
+          "metodo": "hotkey",
+          "valor": [
+            "ctrl",
+            "f"
+          ],
+          "necesita_argumento": true,
+          "descripcion": "Buscar texto"
+        }
+      }
+    },
+    "calculadora": {
+      "tipo": "app",
+      "ejecutable": "calc.exe",
+      "espera_segundos": 1,
+      "acciones": {}
+    },
+    "explorador": {
+      "tipo": "app",
+      "ejecutable": "explorer.exe",
+      "espera_segundos": 1,
+      "acciones": {
+        "nueva_carpeta": {
+          "metodo": "hotkey",
+          "valor": [
+            "ctrl",
+            "shift",
+            "n"
+          ],
+          "necesita_argumento": false,
+          "descripcion": "Nueva carpeta"
+        },
+        "ir_a_ruta": {
+          "metodo": "hotkey",
+          "valor": [
+            "alt",
+            "d"
+          ],
+          "necesita_argumento": true,
+          "descripcion": "Ir a una ruta"
+        }
+      }
+    }
+  },
+  "atajos_universales": {
+    "copiar": {
+      "metodo": "hotkey",
+      "valor": [
+        "ctrl",
+        "c"
+      ],
+      "necesita_argumento": false,
+      "descripcion": "Copiar"
+    },
+    "pegar": {
+      "metodo": "hotkey",
+      "valor": [
+        "ctrl",
+        "v"
+      ],
+      "necesita_argumento": false,
+      "descripcion": "Pegar"
+    },
+    "deshacer": {
+      "metodo": "hotkey",
+      "valor": [
+        "ctrl",
+        "z"
+      ],
+      "necesita_argumento": false,
+      "descripcion": "Deshacer"
+    },
+    "guardar": {
+      "metodo": "hotkey",
+      "valor": [
+        "ctrl",
+        "s"
+      ],
+      "necesita_argumento": false,
+      "descripcion": "Guardar"
+    }
+  }
+}
